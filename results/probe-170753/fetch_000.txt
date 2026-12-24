@@ -1,0 +1,17 @@
+fl=1403f80
+h=www.cloudflare.com
+ip=20.236.52.95
+ts=1798103315.000
+visit_scheme=https
+uag=Mozilla/5.0 cloud-offload
+colo=SEA
+sliver=none
+http=http/1.1
+loc=US
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+bext=off
+kex=X25519MLKEM768
