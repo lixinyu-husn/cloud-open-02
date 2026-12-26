@@ -1,0 +1,28 @@
+{
+  "id": "qqlearn-deep-oss-core-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:57:17+00:00",
+  "finished_at": "2026-12-26T02:57:19+00:00",
+  "duration_sec": 2.37,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "deep_oss_core.json",
+      "bytes": 399843
+    },
+    {
+      "path": "deep_oss_core.py",
+      "bytes": 5319
+    }
+  ],
+  "stdout_tail": "DEEP x86begin-c/yunqiao-qq\nDEEP dengyie/web-qq\nDONE /home/runner/work/cloud-open-02/cloud-open-02/results/qqlearn-deep-oss-core-20261226/deep_oss_core.json 399843\n",
+  "exit_code": 0
+}
