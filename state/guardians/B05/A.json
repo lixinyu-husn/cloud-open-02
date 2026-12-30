@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-02",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T03:01:30+00:00",
+ "at": "2026-12-30T03:26:48+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -42,30 +42,32 @@
   "LOCAL:qq-cloud-immortal-30layers",
   "LOCAL:wb-fifty-insurance",
   "LOCAL:omni-1e8-swarm",
-  "LOCAL:hub-sa-evolve-loop"
+  "LOCAL:hub-sa-evolve-loop",
+  "CLOUD:guardian-fresh-check"
  ],
- "guarded_project_count": 31,
+ "guarded_project_count": 32,
  "auto_24h_discovery": {
   "enabled": true,
   "scope": "all active scheduled 24h tasks",
-  "enrolled_this_run": []
+  "enrolled_this_run": [
+   [
+    "CLOUD:guardian-fresh-check"
+   ]
+  ]
  },
  "sibling_roles": [
   "B",
   "C"
  ],
  "stage_health": {
-  "checked": 31,
-  "healthy": 27,
+  "checked": 32,
+  "healthy": 29,
   "dead": [
-   "CLOUD:always-on-a",
-   "CLOUD:always-on-b",
-   "CLOUD:omni-swarm-1e8",
-   "CLOUD:wb-remote-healer"
+   "CLOUD:always-on-heal",
+   "CLOUD:immortality-umbrella",
+   "CROSS:wb-token-cloud-probe"
   ],
-  "repaired": [
-   null
-  ],
+  "repaired": [],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -82,16 +84,16 @@
    "name": "AI 24x7 Cloud Loop A",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:always-on-b",
    "name": "AI 24x7 Cloud Loop B",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:always-on-c",
@@ -106,8 +108,8 @@
    "name": "AI 24x7 Immortal Cloud Healer (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:endless-paint",
@@ -122,8 +124,8 @@
    "name": "AI 24x7 Immortality Umbrella (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-ask-evolve",
@@ -139,7 +141,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:queued"
   },
   {
    "id": "CLOUD:omni-cloud-compute-hunter",
@@ -171,7 +173,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:queued"
   },
   {
    "id": "CLOUD:omni-hourly-coupling",
@@ -179,7 +181,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:queued"
   },
   {
    "id": "CLOUD:omni-relay-key-harvester",
@@ -194,8 +196,8 @@
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": "in_flight:queued"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -242,8 +244,8 @@
    "name": "WB Remote Healer (10m, free-model, zero WB restart)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:wb-triad-a",
@@ -275,7 +277,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:pending"
   },
   {
    "id": "CLOUD:wish-video-immortal",
@@ -283,15 +285,15 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:in_progress"
   },
   {
    "id": "CROSS:wb-token-cloud-probe",
    "name": "WB Token 云端永登保活探针",
    "kind": "heartbeat_file",
    "repo": "lixinyu-husn/wb-token-cloud-probe",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "api_unavailable:None"
   },
   {
    "id": "LOCAL:qq-cloud-immortal-30layers",
@@ -324,28 +326,43 @@
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
    "reason": ""
+  },
+  {
+   "id": "CLOUD:guardian-fresh-check",
+   "name": "Guardian Fresh Check (Actions GITHUB_TOKEN independent quota)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "healthy": true,
+   "reason": ""
   }
  ],
  "repair_receipts": [
   {
-   "type": "project",
-   "id": "CLOUD:always-on-a",
-   "result": "cooldown"
+   "type": "auto_24h_discovery",
+   "result": "enrolled",
+   "new_tasks": [
+    "CLOUD:guardian-fresh-check"
+   ]
   },
   {
    "type": "project",
-   "id": "CLOUD:always-on-b",
-   "result": "cooldown"
+   "id": "CLOUD:always-on-heal",
+   "result": "dispatch_failed",
+   "workflow": "always-on-heal.yml",
+   "code": 403
   },
   {
    "type": "project",
-   "id": "CLOUD:omni-swarm-1e8",
-   "result": "cooldown"
+   "id": "CLOUD:immortality-umbrella",
+   "result": "dispatch_failed",
+   "workflow": "immortality-umbrella.yml",
+   "code": 403
   },
   {
    "type": "project",
-   "id": "CLOUD:wb-remote-healer",
-   "result": "cooldown"
+   "id": "CROSS:wb-token-cloud-probe",
+   "result": "api_unavailable",
+   "reason": "api_unavailable:None"
   },
   {
    "type": "triad_sibling",
@@ -355,13 +372,7 @@
   {
    "type": "triad_sibling",
    "target": "C",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "result": "dispatch_failed",
-   "code": 404
+   "result": "cooldown"
   },
   {
    "type": "cross_triangle",
