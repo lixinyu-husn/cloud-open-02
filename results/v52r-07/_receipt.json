@@ -1,0 +1,43 @@
+{
+  "id": "v52r-07",
+  "status": "ok",
+  "started_at": "2026-12-30T04:15:55+00:00",
+  "finished_at": "2026-12-30T04:16:12+00:00",
+  "duration_sec": 16.45,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14137
+    },
+    {
+      "path": "knowledge_wiktionary.json",
+      "bytes": 56080
+    },
+    {
+      "path": "news_nyt.json",
+      "bytes": 27505
+    },
+    {
+      "path": "security_nvd_cloud.json",
+      "bytes": 204148
+    },
+    {
+      "path": "software_quay.json",
+      "bytes": 297
+    },
+    {
+      "path": "web_archive_movies.json",
+      "bytes": 155657
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wiktionary 200 \nDOMAIN news_nyt 58 \nDOMAIN web_archive_movies 299 \nDOMAIN security_nvd_cloud 300 \nDOMAIN software_quay 0 HTTP Error 400: Bad Request\n",
+  "exit_code": 0
+}
