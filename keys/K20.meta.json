@@ -1,0 +1,21 @@
+{
+  "key_id": "K20",
+  "generation": 1,
+  "salt": "ccd18ed9227e433574bf8ddf9f0a5dcc",
+  "owner_name": "陈",
+  "owner_uid": "e6cd3eea-d77b-4424-b508-0bf006b24474",
+  "base_fp": "8ffe6889989e",
+  "server_repo": "lixinyu-husn/cloud-open-02",
+  "envelope": "keys/K20-gen1.enc",
+  "cron": "19 */2 * * *",
+  "concurrency_group": "eternal-K20",
+  "triad_group": "T07",
+  "triad_role": "B",
+  "peers": [
+    "K19",
+    "K21",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
