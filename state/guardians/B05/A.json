@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-02",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T02:00:29+00:00",
+ "at": "2026-12-30T03:01:30+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -56,20 +56,16 @@
  ],
  "stage_health": {
   "checked": 31,
-  "healthy": 21,
+  "healthy": 27,
   "dead": [
    "CLOUD:always-on-a",
    "CLOUD:always-on-b",
-   "CLOUD:always-on-heal",
-   "CLOUD:endless-paint",
-   "CLOUD:omni-deep-armor",
-   "CLOUD:omni-relay-key-harvester",
    "CLOUD:omni-swarm-1e8",
-   "CLOUD:overnight-watchdog",
-   "CLOUD:triad-keepalive-a",
-   "CLOUD:triad-keepalive-c"
+   "CLOUD:wb-remote-healer"
   ],
-  "repaired": [],
+  "repaired": [
+   null
+  ],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -95,7 +91,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": false,
-   "reason": "last_run_failed:cancelled"
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:always-on-c",
@@ -110,16 +106,16 @@
    "name": "AI 24x7 Immortal Cloud Healer (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:endless-paint",
    "name": "AI 24x7 Endless Paint & Cross-Session Heal (10m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:immortality-umbrella",
@@ -166,8 +162,8 @@
    "name": "AI 24x7 Omni Deep Armor -> Uncensored (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-efficiency-swarm-1000",
@@ -190,8 +186,8 @@
    "name": "AI 24x7 Omni Relay & Free Key Harvester (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-swarm-1e8",
@@ -214,16 +210,16 @@
    "name": "AI 24x7 Overnight Autonomous Watchdog (10m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:triad-keepalive-a",
    "name": "AI 24x7 Triad Keepalive A (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:triad-keepalive-b",
@@ -238,16 +234,16 @@
    "name": "AI 24x7 Triad Keepalive C (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:None"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:wb-remote-healer",
    "name": "WB Remote Healer (10m, free-model, zero WB restart)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:wb-triad-a",
@@ -343,42 +339,12 @@
   },
   {
    "type": "project",
-   "id": "CLOUD:always-on-heal",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:endless-paint",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:omni-deep-armor",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:omni-relay-key-harvester",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
    "id": "CLOUD:omni-swarm-1e8",
    "result": "cooldown"
   },
   {
    "type": "project",
-   "id": "CLOUD:overnight-watchdog",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:triad-keepalive-a",
-   "result": "cooldown"
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:triad-keepalive-c",
+   "id": "CLOUD:wb-remote-healer",
    "result": "cooldown"
   },
   {
@@ -389,12 +355,21 @@
   {
    "type": "triad_sibling",
    "target": "C",
-   "result": "cooldown"
+   "result": "repaired",
+   "workflow_rebuilt": false
+  },
+  {
+   "type": "triad_sibling",
+   "result": "dispatch_failed",
+   "code": 404
   },
   {
    "type": "cross_triangle",
+   "from": "B05",
    "target": "B13",
-   "result": "cooldown"
+   "result": "dispatch_failed",
+   "workflow_rebuilt": false,
+   "code": 404
   }
  ],
  "isolation": {
