@@ -1,0 +1,23 @@
+{
+  "id": "v52-46",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:08+00:00",
+  "finished_at": "2026-12-30T03:32:08+00:00",
+  "duration_sec": 0.08,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10983
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-02/cloud-open-02/results/v52-46/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_coolapk\", \"category\": \"software\", \"base\": \"https://api.coolapk.com/v6/search?keyword={q}&type=app\", \"kind\": \"json_path\", \"path\": \"data\", \"regex\": {\"id\": \"apkid\", \"title\": \"appname\", \"summary\": \"summary\", \"url\": \"apkid\"}, \"fields\": {}, \"queries\": [\"AI\", \"智能\", \"助手\"], \"pages\": 2, \"cloud\": true, \"bot\": false, \"prefix\": \"https://www.coolapk.com/apk/\", \"opts\": {}, \"note\": \"v51 403，云端重试\"}\n                                                                                                                                                                                                                                                                                                                                   ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
