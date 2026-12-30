@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-02",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T00:58:29+00:00",
+ "at": "2026-12-30T01:05:01+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -164,112 +164,112 @@
    "name": "AI 24x7 Omni Relay & Free Key Harvester (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "no_runs"
   },
   {
    "id": "CLOUD:omni-swarm-1e8",
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
    "name": "omni-web-video-sweep-v46",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:overnight-watchdog",
    "name": "AI 24x7 Overnight Autonomous Watchdog (10m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:triad-keepalive-a",
    "name": "AI 24x7 Triad Keepalive A (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:triad-keepalive-b",
    "name": "AI 24x7 Triad Keepalive B (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:triad-keepalive-c",
    "name": "AI 24x7 Triad Keepalive C (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-remote-healer",
    "name": "WB Remote Healer (10m, free-model, zero WB restart)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-a",
    "name": "WB Remote Healer Triad A (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-b",
    "name": "WB Remote Healer Triad B (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wb-triad-c",
    "name": "WB Remote Healer Triad C (24x7 conflict-free)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wish-video-24x7",
    "name": "Wish Video 24x7 (100 avatars + hourly fuse)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CLOUD:wish-video-immortal",
    "name": "Wish Video Immortal Watchdog (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "workflow_missing"
   },
   {
    "id": "CROSS:wb-token-cloud-probe",
    "name": "WB Token 云端永登保活探针",
    "kind": "heartbeat_file",
    "repo": "lixinyu-husn/wb-token-cloud-probe",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "heartbeat_stale_or_missing:state/heartbeat.json"
   },
   {
    "id": "LOCAL:qq-cloud-immortal-30layers",
@@ -308,7 +308,9 @@
   {
    "type": "project",
    "id": "CLOUD:immortality-umbrella",
-   "result": "cooldown"
+   "result": "dispatched",
+   "workflow": "immortality-umbrella.yml",
+   "code": 204
   },
   {
    "type": "project",
@@ -316,9 +318,113 @@
    "result": "cooldown"
   },
   {
+   "type": "project",
+   "id": "CLOUD:omni-relay-key-harvester",
+   "result": "dispatched",
+   "workflow": "omni-relay-key-harvester.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-swarm-1e8",
+   "result": "dispatched",
+   "workflow": "omni-swarm-1e8.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-web-video-sweep-v46",
+   "result": "dispatch_failed",
+   "workflow": "omni-web-video-sweep-v46.yml",
+   "code": 422
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:overnight-watchdog",
+   "result": "dispatched",
+   "workflow": "overnight-watchdog.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-a",
+   "result": "dispatched",
+   "workflow": "triad-keepalive-a.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-b",
+   "result": "dispatched",
+   "workflow": "triad-keepalive-b.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-c",
+   "result": "dispatched",
+   "workflow": "triad-keepalive-c.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-remote-healer",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-a",
+   "result": "dispatched",
+   "workflow": "wb-triad-a.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-b",
+   "result": "dispatched",
+   "workflow": "wb-triad-b.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-triad-c",
+   "result": "dispatched",
+   "workflow": "wb-triad-c.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wish-video-24x7",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wish-video-immortal",
+   "result": "dispatched",
+   "workflow": "wish-video-immortal.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CROSS:wb-token-cloud-probe",
+   "result": "cooldown"
+  },
+  {
    "type": "triad_sibling",
    "target": "B",
-   "result": "cooldown"
+   "result": "repaired",
+   "workflow_rebuilt": false
+  },
+  {
+   "type": "triad_sibling",
+   "target": "C",
+   "result": "repaired",
+   "workflow_rebuilt": false
+  },
+  {
+   "type": "triad_sibling",
+   "result": "dispatch_failed",
+   "code": 404
   },
   {
    "type": "cross_triangle",
@@ -341,7 +447,7 @@
    "from": "B02",
    "target": "B08",
    "result": "dispatch_failed",
-   "workflow_rebuilt": false,
+   "workflow_rebuilt": true,
    "code": 404
   },
   {
@@ -357,7 +463,7 @@
    "from": "B02",
    "target": "B11",
    "result": "dispatch_failed",
-   "workflow_rebuilt": false,
+   "workflow_rebuilt": true,
    "code": 404
   },
   {
